@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "origem": "Salário",
+    "valor": 1200,
+    "data": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "origem": "Freelance",
+    "valor": 300,
+    "data": "2024-01-15"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "despesas": [
+    {
+      "id": 1,
+      "userId": 1,
+      "valor": 120,
+      "categoria": "Alimentação",
+      "data": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "valor": 60,
+      "categoria": "Transportes",
+      "data": "2024-01-15"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "valor": 200,
+      "categoria": "Renda",
+      "data": "2024-02-01"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "valor": 45,
+      "categoria": "Lazer",
+      "data": "2024-02-12"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "valor": 30,
+      "categoria": "Saúde",
+      "data": "2024-03-05"
+    }
+  ],
+  "ganhos": [
+    {
+      "id": 1,
+      "userId": 1,
+      "valor": 1200,
+      "categoria": "Salário",
+      "data": "2024-01-01"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "valor": 150,
+      "categoria": "Freelance",
+      "data": "2024-01-20"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "valor": 1200,
+      "categoria": "Salário",
+      "data": "2024-02-01"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "valor": 100,
+      "categoria": "Vendas",
+      "data": "2024-03-02"
+    }
+  ],
+  "metas": [
+    {
+      "id": 1,
+      "userId": 1,
+      "titulo": "Poupar para férias",
+      "valorObjetivo": 1000,
+      "valorAtual": 200,
+      "dataLimite": "2024-08-01"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "titulo": "Fundo de emergência",
+      "valorObjetivo": 3000,
+      "valorAtual": 500,
+      "dataLimite": "2024-12-31"
+    }
+  ]
+}

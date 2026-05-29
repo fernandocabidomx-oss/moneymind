@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Supermercado",
+    "amount": 45.90,
+    "date": "2026-04-01"
+  },
+  {
+    "id": 2,
+    "title": "Combustível",
+    "amount": 30.00,
+    "date": "2026-04-02"
+  },
+  {
+    "id": 3,
+    "title": "Alimentação",
+    "amount": 120,
+    "date": "2024-01-10"
+  },
+  {
+    "id": 4,
+    "title": "Transporte",
+    "amount": 50,
+    "date": "2024-01-12"
+  }
+]

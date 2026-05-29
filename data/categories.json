@@ -1,0 +1,16 @@
+{
+  "despesas": [
+    "Alimentação",
+    "Transporte",
+    "Casa",
+    "Lazer",
+    "Outros"
+  ],
+  "ganhos": [
+    "Salário",
+    "Investimentos",
+    "Vendas",
+    "Freelance",
+    "Outros"
+  ]
+}
